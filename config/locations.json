@@ -1,0 +1,50 @@
+[
+  {
+    "id": "los-angeles",
+    "name": "Los Angeles",
+    "lat": 34.0522,
+    "lon": -118.2437
+  },
+  {
+    "id": "santa-clarita",
+    "name": "Santa Clarita",
+    "lat": 34.3917,
+    "lon": -118.5426
+  },
+  {
+    "id": "grapevine",
+    "name": "Grapevine (Tejon Pass)",
+    "lat": 34.8419,
+    "lon": -118.8651
+  },
+  {
+    "id": "bakersfield",
+    "name": "Bakersfield",
+    "lat": 35.3733,
+    "lon": -119.0187
+  },
+  {
+    "id": "kettleman-city",
+    "name": "Kettleman City",
+    "lat": 36.005,
+    "lon": -119.9615
+  },
+  {
+    "id": "los-banos",
+    "name": "Los Banos",
+    "lat": 37.0583,
+    "lon": -120.8499
+  },
+  {
+    "id": "tracy",
+    "name": "Tracy",
+    "lat": 37.7397,
+    "lon": -121.4252
+  },
+  {
+    "id": "oakland",
+    "name": "Oakland",
+    "lat": 37.8044,
+    "lon": -122.2712
+  }
+]

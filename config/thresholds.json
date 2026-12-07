@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "lookaheadHours": 6,
+  "defaultRadiusKm": 30,
+  "minSeverity": 1,
+  "types": {
+    "THUNDERSTORM": {
+      "label": "Thunderstorm",
+      "codes": {
+        "95": 3,
+        "96": 4,
+        "99": 4
+      }
+    },
+    "HIGH_WIND": {
+      "label": "High winds",
+      "metric": "gustKmh",
+      "levels": [
+        40,
+        55,
+        70,
+        90
+      ]
+    },
+    "HEAVY_RAIN": {
+      "label": "Heavy rain",
+      "metric": "precipMm",
+      "levels": [
+        2.5,
+        7.5,
+        15,
+        30
+      ]
+    },
+    "HEAT": {
+      "label": "Extreme heat",
+      "metric": "tempC",
+      "levels": [
+        36,
+        40,
+        43,
+        46
+      ]
+    },
+    "FOG": {
+      "label": "Dense fog",
+      "codes": {
+        "45": 2,
+        "48": 2
+      }
+    },
+    "FREEZING": {
+      "label": "Freezing rain / ice",
+      "codes": {
+        "56": 2,
+        "57": 3,
+        "66": 3,
+        "67": 4
+      }
+    },
+    "SNOW": {
+      "label": "Snow",
+      "codes": {
+        "71": 1,
+        "73": 2,
+        "75": 3,
+        "77": 2,
+        "85": 2,
+        "86": 3
+      }
+    }
+  }
+}

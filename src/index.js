@@ -2,7 +2,7 @@
 // Polls the forecast for each monitored location, classifies hazards against
 // config/thresholds.json and produces normalised alert events (and CLEARED events).
 import fs from 'node:fs';
-import { env, envNum, log, logProduced, LOG_EVENTS, kafka, ensureTopics, startHealth, onShutdown } from './common.js';
+import { env, envNum, log, enforceRetention, logProduced, LOG_EVENTS, kafka, ensureTopics, startHealth, onShutdown } from './common.js';
 import { fetchForecast } from './open-meteo.js';
 import { eventsForLocation, diffCleared, demoEvents } from './rules.js';
 import pkg from '../package.json' with { type: 'json' };
@@ -67,6 +67,7 @@ async function poll() {
 }
 
 await ensureTopics(k, [TOPIC]);
+enforceRetention(k, [TOPIC]);
 await producer.connect();
 startHealth(() => ({ version: pkg.version, thresholds: cfg.version, locations: locations.length, polls, produced, lastPollAt, lastError }));
 await poll();
